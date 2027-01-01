@@ -1,3 +1,9 @@
+## [1.0.3](https://github.com/akastem23-cmyk/morphe-patches/compare/v1.0.2...v1.0.3) (2027-01-01)
+
+### 🐛 Bug Fixes
+
+* **accpro:** revert crashlytics change ([615cf7b](https://github.com/akastem23-cmyk/morphe-patches/commit/615cf7b2b8cc74bde5639f9e4c6d4dd9eeda8438))
+
 ## [1.0.2](https://github.com/akastem23-cmyk/morphe-patches/compare/v1.0.1...v1.0.2) (2027-01-01)
 
 ### 🐛 Bug Fixes

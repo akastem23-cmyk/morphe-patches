@@ -1,7 +1,7 @@
 {
-  "created_at": "2027-01-01T13:55:00",
-  "description": "## [1.0.2](https://github.com/akastem23-cmyk/morphe-patches/compare/v1.0.1...v1.0.2) (2027-01-01)\n\n### 🐛 Bug Fixes\n\n* add new bundle logo ([42026c2](https://github.com/akastem23-cmyk/morphe-patches/commit/42026c2e81f3a1ef07175cc28cadf6320502225e))\n* fix group line in build.gradle.kts ([8a44b88](https://github.com/akastem23-cmyk/morphe-patches/commit/8a44b88de8cdfbd0da109fd2c72ae47217a963ad))\n* new bundle logo ([9a9e0a7](https://github.com/akastem23-cmyk/morphe-patches/commit/9a9e0a7b67141bf874af1cdd9f90a8b113cae6a5))",
-  "download_url": "https://github.com/akastem23-cmyk/morphe-patches/releases/download/v1.0.2/patches-1.0.2.mpp",
+  "created_at": "2027-01-01T16:28:33",
+  "description": "## [1.0.3](https://github.com/akastem23-cmyk/morphe-patches/compare/v1.0.2...v1.0.3) (2027-01-01)\n\n### 🐛 Bug Fixes\n\n* **accpro:** revert crashlytics change ([615cf7b](https://github.com/akastem23-cmyk/morphe-patches/commit/615cf7b2b8cc74bde5639f9e4c6d4dd9eeda8438))",
+  "download_url": "https://github.com/akastem23-cmyk/morphe-patches/releases/download/v1.0.3/patches-1.0.3.mpp",
   "signature_download_url": "",
-  "version": "1.0.2"
+  "version": "1.0.3"
 }
