@@ -1,7 +1,9 @@
 package app.template.patches.accpro.premium
 
+import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
 import app.morphe.patcher.patch.bytecodePatch
 import app.template.patches.shared.Constants.COMPATIBILITY_ACCPRO
+import app.template.patches.shared.clearBody
 import app.template.patches.shared.firebase.spoofFirebaseCertHashPatch
 import app.template.patches.shared.installer.spoofInstallSourcePatch
 import app.template.patches.shared.killPairIpFull
@@ -63,8 +65,24 @@ val accProPremiumPatch = bytecodePatch(
         SelfDestructFingerprint.method.returnEarly()
 
         // 3. Nop app-own signature check + ipi state setter (cyq.罏(Context,List)V).
-        //    (Turbo fix reverted for a crash test.)
         SignatureCheckFingerprint.method.returnEarly()
+
+        // 3b. Turbo mode: the switch listener (hnf.onCheckedChanged) blocks the switch
+        //     while ipi.ס (purchased) is false — it shows the upgrade dialog and
+        //     unchecks the switch. Setting the ipi flags true in cyq.罏 crashed the app
+        //     on launch, so instead the listener body is replaced by the same call the
+        //     original method makes when the gate passes: AutoAccessSrvc.蘳(ctx, z).
+        TurboSwitchListenerFingerprint.method.apply {
+            clearBody()
+            addInstructions(
+                0,
+                """
+                    iget-object v0, p0, Lhnf;->礹:Lbwk;
+                    invoke-static {v0, p2}, Lcom/a0soft/gphone/acc/acs/AutoAccessSrvc;->蘳(Landroid/content/Context; Z)V
+                    return-void
+                """.trimIndent(),
+            )
+        }
 
         // 4. Force isPro = true (dpx.鷋()Z).
         IsProFingerprint.method.returnEarly(true)
