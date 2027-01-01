@@ -1,216 +1,122 @@
-<p align="center">
-<img src="patches-bundle.png" width="190">
-</p>
+[Image blocked: Akash Babu's Morphe Patches logo]
 
-# 👋🧩 Doom's Morphe Patches
-<p align="center">
+👋🧩 Akash Babu's Morphe Patches
 
-![GitHub Release](https://img.shields.io/github/v/release/rushiranpise/morphe-patches?style=for-the-badge)
-![License](https://img.shields.io/github/license/rushiranpise/morphe-patches?style=for-the-badge)
-![GitHub Stars](https://img.shields.io/github/stars/rushiranpise/morphe-patches?style=for-the-badge)
-![GitHub Forks](https://img.shields.io/github/forks/rushiranpise/morphe-patches?style=for-the-badge)
-![GitHub Issues](https://img.shields.io/github/issues/rushiranpise/morphe-patches?style=for-the-badge)
-![Active GitHub Discussions](https://img.shields.io/github/discussions-search/rushiranpise/morphe-patches?query=is%3Aopen&style=for-the-badge&label=active%20discussions)
+Image not available Image not available Image not available Image not available Image not available
 
-</p>
-<br/>
 
-> [!NOTE]
->
-> *Just some patches I make in my free time, with a little(most :p) help from AI.*
->
-> Patch requests are always welcome, **but please read the [new announcement](https://github.com/rushiranpise/morphe-patches/discussions/71) before opening an issue!**
->
-> If you find this project useful and want to help support its development, consider [donating](#donate). :pray:
+My personal collection of patches for Morphe, for a small set of apps I use.
 
-<br/>
+Based on Doom's Morphe Patches by rushiranpise (GPLv3). Changes: trimmed to the apps below, 1Tap Cleaner Turbo mode fix, Crashlytics collection disabled.
 
-This is my personal collection of patches that I use with **Morphe**.  
-Everything here is AI‑generated (mostly for fun and learning), then tested enough to not explode :p.
+Hindi version of this README: jump to the Hindi section
 
-## Contents
+Contents
+How to use these patches
+Apps covered
+Patches list
+How to update / add a new patch
+FAQ
+Disclaimer
+Credits
+License
+हिंदी
+How to use these patches
+Click here to add these patches to Morphe: https://morphe.software/add-source?github=akastem23-cmyk/morphe-patches
 
-- [How to use these patches](#how-to-use-these-patches)
-- [Issues / requests](#issues--requests)
-- [Reporting bugs](#reporting-bugs)
-- [Patches list](#-patches-list)
-- [FAQ](#faq)
-- [Donate](#donate)
-- [Disclaimer](#disclaimer)
+Or manually add this repository URL as a patch source in Morphe: https://github.com/akastem23-cmyk/morphe-patches
 
-## ❓ About
+Only one source should provide a patch for an app at a time — if you also use another source (e.g. hxreborn's), do not enable the same patch from two sources together.
 
-## 🧠 Why AI‑generated?
+Apps covered
 
-Because I’m curious what LLMs can do with code diffs.  
-No magic, no secrets — just a hobby.
 
-## ⚠️ Very important disclaimer
 
-I do this in my spare time.
-Patches work *for me* on *my machine*.
-Test before using on anything important.
-Seriously...
+App	Package
+1Tap Cleaner	com.a0soft.gphone.acc.free
+AccuWeather	com.accuweather.android
+AdGuard	com.adguard.android
+AmoledPix	com.androholic.amoledpix
+Amazon Shopping	com.amazon.mShop.android.shopping
+Amazon India	in.amazon.mShop.android.shopping
+Server Auditor	com.server.auditor.ssh.client
+Telegram	org.telegram.messenger
+Canva	com.canva.editor
+PLAYit	com.playit.videoplayer
+Proton VPN	ch.protonvpn.android
+🩹 Patches list
+How to update / add a new patch
+The patches list above is generated automatically on every release — do not edit it by hand.
 
-## 📬 Issues / requests
+Edit or add a patch under patches/src/main/kotlin/app/template/patches/<app>/.
+Commit with a conventional message, e.g. fix(accpro): ... or feat(accpro): ....
+Push, then run Actions → Release → Run workflow (branch main).
+The workflow builds patches-<version>.mpp and regenerates the patches list in this README.
+Morphe picks up the new release from this repository as the patch source.
+FAQ
+How do I use this?
+Add the source in Morphe (link above), pick an app, choose the patch and patch the APK.
 
-Found something broken? Have a new patch idea?
-Open an issue — I might get to it when I'm bored.
+What APK version or format should I use?
+Use the exact version the patch lists as supported; for 1Tap Cleaner that is 5.22 (APKM).
 
-Useful links:
+Why does a patched app ask to update or fail signature checks?
+A patched APK is re-signed, so the original signature no longer matches. Use the source's "Disable Play Store updates" universal patch if you want to keep the patched build.
 
-- [Bug report](https://github.com/rushiranpise/morphe-patches/issues/new?template=bug_report.yml)
-- [Patch broken after app update](https://github.com/rushiranpise/morphe-patches/issues/new?template=patch_broken_after_update.yml)
-- [Enhancement request](https://github.com/rushiranpise/morphe-patches/issues/new?template=enhancement_request.yml)
-- [App request discussion](https://github.com/rushiranpise/morphe-patches/discussions/new?category=app-requests)
+A patch broke after an app update
+Open an issue with the app name, app version and the patch source release used.
 
-Before requesting a patch:
+Disclaimer
+Patches are provided as-is, for personal use, without any warranty. Use them at your own risk and test before relying on them.
 
-- Search existing issues and discussions first.
-- Check whether the feature depends on server-side validation.
-- Include the app name, package name, and Play Store link when possible.
-- Do not request region-lock bypasses.
+❤️ Credits
+Original patches: rushiranpise / Doom's Morphe Patches (GPLv3)
+Modifications: Akash Babu
+📜 License
+GPLv3 — see LICENSE [blocked].
 
-## How to use these patches
+🇮🇳 हिंदी
+यह मेरा अपना Morphe patch collection है, उन कुछ apps के लिए जो मैं इस्तेमाल करता हूँ।
 
-Click here to add these patches to Morphe: https://morphe.software/add-source?github=rushiranpise/morphe-patches
+यह repo Doom's Morphe Patches (GPLv3) पर आधारित है — कुछ apps रखे गए हैं, 1Tap Cleaner का Turbo mode fix और Crashlytics collection band किया गया है।
 
-Or manually add this repository URL as a patch source in Morphe: https://github.com/rushiranpise/morphe-patches
+इन patches को कैसे इस्तेमाल करें
+Morphe में इन patches को जोड़ने के लिए यह link खोलो: https://morphe.software/add-source?github=akastem23-cmyk/morphe-patches
 
-The latest generated patch source release and channel are shown at the top of the [patches list](#-patches-list).
+या Morphe में Add source से यह URL डालो: https://github.com/akastem23-cmyk/morphe-patches
 
-## Reporting bugs
+एक app का patch एक ही source से on करो — अगर कोई दूसरा source भी है (जैसे hxreborn का), तो एक ही patch दोनों जगह से एक साथ enable मत करो।
 
-See [Capture logs](#capture-logs) before opening a bug report.
+कौन से apps हैं
+1Tap Cleaner, AccuWeather, AdGuard, AmoledPix, Amazon Shopping, Amazon India, Server Auditor, Telegram, Canva, PLAYit, Proton VPN — पूरी package list ऊपर वाली table में है।
 
-Bug reports must include:
+Patch list
+Patch list ऊपर English section में है — वह हर release पर अपने आप बनती है, उसे हाथ से मत बदलो।
 
-- Logs
-- App version
-- Patch source release used to create the patched APK, for example `stable v1.8.0` or `dev v1.8.0-dev.3`
-- APK source/type, for example `APKMirror APK arm64-v8a` or `APKPure XAPK`
-
-## 🩹 Patches list
-
-<!-- PATCHES_START -->
-> **[v1.0.1](https://github.com/akastem23-cmyk/morphe-patches/releases/tag/v1.0.1)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**74 patches** across **13 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
-
-| # | App | Patches | Version | Package |
-|---|---|---|---|---|
-| 1 | [**1Tap Cleaner**](PATCHES.md#1tap-cleaner-coma0softgphoneaccfree) | 1 | `5.22` | [`com.a0soft.gphone.acc.free`](https://play.google.com/store/apps/details?id=com.a0soft.gphone.acc.free) |
-| 2 | [**AccuWeather**](PATCHES.md#accuweather-comaccuweatherandroid) | 1 | `21.1.15-3-rc` | [`com.accuweather.android`](https://play.google.com/store/apps/details?id=com.accuweather.android) |
-| 3 | [**AdGuard**](PATCHES.md#adguard-comadguardandroid) | 1 | `4.14.68` | [`com.adguard.android`](https://play.google.com/store/apps/details?id=com.adguard.android) |
-| 4 | [**Amazon India**](PATCHES.md#amazon-india-inamazonmshopandroidshopping) | 8 | `32.19.0.300` | [`in.amazon.mShop.android.shopping`](https://play.google.com/store/apps/details?id=in.amazon.mShop.android.shopping) |
-| 5 | [**Amazon Shopping**](PATCHES.md#amazon-shopping-comamazonmshopandroidshopping) | 8 | `32.19.0.100` | [`com.amazon.mShop.android.shopping`](https://play.google.com/store/apps/details?id=com.amazon.mShop.android.shopping) |
-| 6 | [**AmoledPix**](PATCHES.md#amoledpix-comandroholicamoledpix) | 1 | `7.3` | [`com.androholic.amoledpix`](https://play.google.com/store/apps/details?id=com.androholic.amoledpix) |
-| 7 | [**Canva**](PATCHES.md#canva-comcanvaeditor) | 1 | `2.377.0` | [`com.canva.editor`](https://play.google.com/store/apps/details?id=com.canva.editor) |
-| 8 | [**PLAYit**](PATCHES.md#playit-complayitvideoplayer) | 1 | `2.7.50.12` | [`com.playit.videoplayer`](https://play.google.com/store/apps/details?id=com.playit.videoplayer) |
-| 9 | [**Proton VPN**](PATCHES.md#proton-vpn-chprotonvpnandroid) | 1 | `5.19.78.0` | [`ch.protonvpn.android`](https://play.google.com/store/apps/details?id=ch.protonvpn.android) |
-| 10 | [**Server Auditor**](PATCHES.md#server-auditor-comserverauditorsshclient) | 1 | `7.11.2` | [`com.server.auditor.ssh.client`](https://play.google.com/store/apps/details?id=com.server.auditor.ssh.client) |
-| 11 | [**Telegram**](PATCHES.md#telegram-orgtelegrammessenger) | 14 | `12.10.1` | [`org.telegram.messenger`](https://play.google.com/store/apps/details?id=org.telegram.messenger) |
-| 12 | [**Telegram Plus**](PATCHES.md#telegram-plus-orgtelegramplus) | 15 | `12.10.1.1` | [`org.telegram.plus`](https://play.google.com/store/apps/details?id=org.telegram.plus) |
-| 13 | [**Telegram Web**](PATCHES.md#telegram-web-orgtelegrammessengerweb) | 14 | `12.10.1` | [`org.telegram.messenger.web`](https://play.google.com/store/apps/details?id=org.telegram.messenger.web) |
-| 14 | [**Universal**](PATCHES.md#universal) | 7 | — | — |
-<!-- PATCHES_END -->
-
-### 📙 Contributing
-
-Thank you for considering contributing to Rushi's Morphe Patches.  
-You can find the contribution guidelines [here](CONTRIBUTING.md).
-
-### 🛠️ Building
-
-To build Rushi's Morphe Patches,
-you can follow the [Morphe documentation](https://github.com/MorpheApp/morphe-documentation).
-
-> **Note:** Not all apps can be patched. Server-side features (AI, cloud sync, server-validated subscriptions) cannot be bypassed.
-
-## FAQ
-
-### How do I use this?
-Install [Morphe Manager](https://morphe.software), add this repo as a patch source, then select an app to patch.
-
-### Capture logs
-
-Refer to [Morphe Documentation](https://github.com/MorpheApp/morphe-documentation/blob/main/docs/morphe-resources/questions.md#40-capture-logs). When opening a bug report, include the relevant logs, the patch source release you used (for example `stable v1.8.0` or `dev v1.8.0-dev.3`), and the APK source/type.
-
-### Help, why can't I log in with my Google account? Why doesn't Google Drive work?
-MicroG integration is needed for features that require Google Play Services.
-Patches use [Morphe MicroG](https://morphe.software/microg) 8.0 or newer (`app.morphe.android.gms`). Apps patched for MicroG 7 or older must be patched again.
-Patched apps are re-signed, which breaks Google Play Services authentication. This is a known limitation for all patched apps.
-
-### What APK version or format should I use?
-Use the suggested app versions. Download clean APK, XAPK, or APKM files from a reputable source, prefer `arm64-v8a` for modern phones, and avoid already-modded or repacked APKs when reporting bugs.
-
-### Can you make a patch for \[Super Cool App Goes Here\]?
-Maybe? Each patch is different, and many features use server-side functionality that cannot be modified. Before submitting a request, please check the existing open (and closed!) issues to reduce duplication.
-
-### You haven't completed my patch request.. Did you not see it? / Did you forget? / Why do you hate me?
-I did see it. I haven't forgotten. We're good, bro. I'm a one-person "team" who does this stuff in my free time. If it's within my technical capabilities, I'll get around to it at some point.
-
-## ❤️ Donate
-
-Donations are **completely optional**. There is no requirement to contribute using the project, reporting bugs, sharing feedback, and helping the community are already greatly appreciated.
-
-I'm a **full-time student** (read: perpetually broke 😅). Maintaining these patches comes with costs like AI subscription bills, late-night debugging sessions, and way too much coffee.
-
-If you find this project useful and would like to support its development, a small donation would genuinely help me keep things running (and keep the AI subscriptions active).
-
-<details>
-<summary><strong>Show donation methods</strong></summary>
-
-<br>
-
-### 🎁 Google Play Gift Card
-
-1. Visit **https://play.google.com/store/giftcards**
-2. Select a gift card value or enter a custom amount.
-3. Choose **Email** as the delivery method.
-4. Send it to **rushiranpise17@gmail.com**.
-5. Optionally include your name and a short gift message.
-
-### 🇮🇳 Google Pay (UPI)
-
-`rushiranpise17-2@okaxis`
-
-### 💳 PayPal
-
-`rushiforai@gmail.com`
-
-### 🇺🇸 Zelle
-
-`rushiranpise17@gmail.com`
-
-</details>
-
-Even a small amount makes a difference. Thank you for supporting the project! 🙏
-
-## 📩 Developers
-
-If you're an app developer and have concerns about a patch, feel free to contact me or submit a takedown request.
-
-I'm happy to discuss issues and will review reasonable requests in good faith.
-
-## Disclaimer
-
-> **⚠️ Legal Notice**
->
-> This project is provided for **educational and research purposes only**. The patches in this repository modify third-party applications and may violate the terms of service of those applications.
->
-> - This project is **not affiliated** with any of the app developers listed above.
-> - Use these patches **at your own risk**. The author is not responsible for any consequences.
-> - If you are a developer or rights holder and believe this project infringes on your rights, please [submit a takedown request](https://github.com/rushiranpise/morphe-patches/issues/new?template=takedown-request.yml) and the relevant patches will be **promptly removed**.
-> - Users are encouraged to **support developers** by purchasing legitimate subscriptions if they find the apps useful.
-
-## ❤️ Credits
-
-Thanks to:
-
-- [Morphe](https://github.com/MorpheApp/)
-- [Revanced](https://github.com/revanced)
-- Contributors
-- Everyone who reports bugs and tests patches
-
-## 📜 License
-
-Rushi's Morphe Patches are licensed under the [GNU General Public License v3.0](LICENSE)
+नया patch कैसे जोड़ें या update कैसे करें
+patches/src/main/kotlin/app/template/patches/<app>/ में code बदलो या नया folder बनाओ।
+fix(...) या feat(...) वाले message से commit करो।
+Push करके GitHub → Actions → Release → Run workflow चलाओ।
+Workflow patches-<version>.mpp बनाता है और README की patch list अपने आप update हो जाती है।
+Morphe नया release अपने आप इस repo से ले लेता है।
+सवाल-जवाब
+इसे इस्तेमाल कैसे करें?
+Morphe में source add करो, app चुनो, patch select करो और APK patch करो।
+
+कौन सा APK version या format चाहिए?
+वही version जो patch में supported लिखा है; 1Tap Cleaner के लिए 5.22 (APKM)।
+
+Patched app update माँगे या signature fail हो?
+Patched APK दोबारा sign होता है, इसलिए original signature मेल नहीं खाता। चाहो तो source का "Disable Play Store updates" universal patch on कर लो।
+
+App update के बाद patch टूट गया
+Issue खोलो — app का नाम, version और इस्तेमाल किया patch source release लिखो।
+
+अस्वीकरण
+ये patches जैसे हैं वैसे दिए गए हैं — personal use के लिए, कोई warranty नहीं। अपने जोखिम पर इस्तेमाल करो।
+
+श्रेय
+Original patches: rushiranpise / Doom's Morphe Patches (GPLv3)
+बदलाव: Akash Babu
+लाइसेंस
+GPLv3 — देखो LICENSE [blocked]।
