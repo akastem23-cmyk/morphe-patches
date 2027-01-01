@@ -1,4 +1,4 @@
-group = "app.rushiranpise.morphe-patches"
+group = "app.rushiranpise.morphe-patches" → group = "app.akastem23.morphe-patches"
 
 patches {
     about {
