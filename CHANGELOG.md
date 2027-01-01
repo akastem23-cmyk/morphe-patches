@@ -1,3 +1,9 @@
+## [1.0.1](https://github.com/akastem23-cmyk/morphe-patches/compare/v1.0.0...v1.0.1) (2027-01-01)
+
+### 🐛 Bug Fixes
+
+* **accpro:** disable crashlytics collection ([2975b10](https://github.com/akastem23-cmyk/morphe-patches/commit/2975b10ffb49ce535498aacf1d3519f2ad2c45ad))
+
 ## 1.0.0 (2027-01-01)
 
 ### 🐛 Bug Fixes
