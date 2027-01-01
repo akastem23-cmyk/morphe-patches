@@ -1,3 +1,10 @@
+## [1.0.5](https://github.com/akastem23-cmyk/morphe-patches/compare/v1.0.4...v1.0.5) (2027-01-01)
+
+### 🐛 Bug Fixes
+
+* **accpro:** bypass turbo switch gate in hnf.onCheckedChanged ([534df58](https://github.com/akastem23-cmyk/morphe-patches/commit/534df581c9332c003a6e7918434c77b82203681f))
+* **accpro:** bypass turbo switch gate in hnf.onCheckedChanged ([3c7233c](https://github.com/akastem23-cmyk/morphe-patches/commit/3c7233c98fd84c06958911bd8f65d45dfe25f249))
+
 ## [1.0.4](https://github.com/akastem23-cmyk/morphe-patches/compare/v1.0.3...v1.0.4) (2027-01-01)
 
 ### 🐛 Bug Fixes
