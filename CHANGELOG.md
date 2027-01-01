@@ -1,3 +1,9 @@
+## 1.0.0 (2027-01-01)
+
+### 🐛 Bug Fixes
+
+* keep only selected app patches ([1b3c17b](https://github.com/akastem23-cmyk/morphe-patches/commit/1b3c17b4a71c0d4f6548a1010edd4ae0d31d9b98))
+
 ## [1.25.0](https://github.com/rushiforai/morphe-patches/compare/v1.24.0...v1.25.0) (2026-12-28)
 
 ### 🐛 Bug Fixes
