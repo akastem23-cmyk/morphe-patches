@@ -110,5 +110,12 @@ val accProPremiumPatch = bytecodePatch(
         // builds the AlertDialog with the upgrade message. Called from dul and deb
         // on startup, completely bypassing dvr.鷋 and the ipi state checks.
         UpgradeDialogFragmentFingerprint.method.returnEarly(false)
+
+        // 9. Turn Firebase Crashlytics collection off: force the app's own
+        //    "user disabled crash reporting" pref check (bc0.罏()Z) to true,
+        //    and nop the app's recordException / log wrappers (bc0.鱹 / bc0.鷋).
+        CrashlyticsUserDisabledFingerprint.method.returnEarly(true)
+        CrashlyticsRecordExceptionFingerprint.method.returnEarly()
+        CrashlyticsLogFingerprint.method.returnEarly()
     }
 }
