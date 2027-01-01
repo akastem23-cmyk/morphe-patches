@@ -1,3 +1,11 @@
+## [1.0.2](https://github.com/akastem23-cmyk/morphe-patches/compare/v1.0.1...v1.0.2) (2027-01-01)
+
+### 🐛 Bug Fixes
+
+* add new bundle logo ([42026c2](https://github.com/akastem23-cmyk/morphe-patches/commit/42026c2e81f3a1ef07175cc28cadf6320502225e))
+* fix group line in build.gradle.kts ([8a44b88](https://github.com/akastem23-cmyk/morphe-patches/commit/8a44b88de8cdfbd0da109fd2c72ae47217a963ad))
+* new bundle logo ([9a9e0a7](https://github.com/akastem23-cmyk/morphe-patches/commit/9a9e0a7b67141bf874af1cdd9f90a8b113cae6a5))
+
 ## [1.0.1](https://github.com/akastem23-cmyk/morphe-patches/compare/v1.0.0...v1.0.1) (2027-01-01)
 
 ### 🐛 Bug Fixes
