@@ -1,3 +1,4 @@
+// crashlytics change reverted
 package app.template.patches.accpro.premium
 
 import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
